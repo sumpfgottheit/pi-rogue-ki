@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "models": {
+    "atlas-chat": {
+      "display_name": "Atlas Chat",
+      "context_window": 32768,
+      "max_tokens": 4096,
+      "input": ["text"],
+      "reasoning": []
+    },
+    "team/orion": {
+      "display_name": "Orion Vision",
+      "context_window": 131072,
+      "max_tokens": 8192,
+      "input": ["text", "image"],
+      "reasoning": ["off", "low", "medium", "high"],
+      "cost": { "currency": "USD", "input": 0.5, "output": 1.5 },
+      "harnesses": ["pi"],
+      "byok": "orion"
+    }
+  },
+  "routes": {
+    "atlas-chat": "local",
+    "team/orion": "internal"
+  },
+  "missing": []
+}

@@ -1,0 +1,50 @@
+{
+  "name": "pi-rogue-ki",
+  "version": "0.1.2",
+  "description": "Pi model discovery for New API with a configurable Rogue KI catalog",
+  "keywords": [
+    "pi-package",
+    "pi-extension"
+  ],
+  "type": "module",
+  "files": [
+    "index.ts",
+    "config.ts",
+    "catalog.ts",
+    "wizard.ts",
+    "examples/catalog.json"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": ">=1.12.0 <2",
+    "@earendil-works/pi-tui": ">=1.12.0 <2"
+  },
+  "author": "Astra 6.3",
+  "reviewer": "Fable 5.2",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sumpfgottheit/pi-rogue-ki.git"
+  },
+  "homepage": "https://github.com/sumpfgottheit/pi-rogue-ki#readme",
+  "bugs": "https://github.com/sumpfgottheit/pi-rogue-ki/issues",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.mjs",
+    "check": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "1.12.0",
+    "@earendil-works/pi-tui": "1.12.0",
+    "@types/node": "22.19.1",
+    "jiti": "2.7.0",
+    "typescript": "5.9.3"
+  }
+}
