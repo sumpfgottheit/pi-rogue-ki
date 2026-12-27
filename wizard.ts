@@ -202,7 +202,7 @@ export async function wizard(
 		const value = await ask(
 			ctx,
 			`Personal key for ${clean(label)}`,
-			["Optional. Pi sends this key to New API only for this provider’s models.", "Your input is hidden."],
+			["Optional. Pi sends this key to New API only for models from this provider.", "Your input is hidden."],
 			{ mask: true, placeholder: draft.byok[label] ? "Enter to remove the key" : "Enter to skip" },
 			(text) => /^[\x21-\x7e]*$/.test(text) && !text.includes("$") ? text : new Error("Invalid key."),
 		);
